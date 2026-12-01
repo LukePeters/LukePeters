@@ -3,7 +3,7 @@
 - 👨🏻‍💻 CTO at [Grafton Studio](https://graftonstudio.com)
 - 📡 Leveling up in cybersecurity, networking, and system administration
 - 📟 Tinkering with electronics, microcontrollers, CAD, and 3D printing
-- ⚙️ Learning CNC machining in my basement workshop
+- ⚙️ Learning CNC machining in my garage workshop
 
 ### Most interested in:
 
